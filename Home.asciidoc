@@ -10,7 +10,7 @@ Welcome to the stm32_lcd_i2c_20x5 wiki!
  void lcd_sendCommand(uint8_t command);  //send a command
  void lcd_printChar(char character);  //print a char
 
-*Define
+* Define
 
   #include "lcd_i2c.h"
   I2C_HandleTypeDef hi2c1;
