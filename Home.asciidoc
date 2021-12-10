@@ -5,7 +5,7 @@ Welcome to the stm32_lcd_i2c_20x5 wiki!
  void lcd_init(void);  //initialize lcd as 4 bit mode
  void lcd_clear(void); //clear all lcd and set cursor to 0
  void lcd_print(char *stringa);  //print a char array
- void lcd_clearString(uint8_t col_a, uint8_t col_b, uint8_t row);  //clear a string from col_a to col_b in row
+ void lcd_clearString(uint8_t col_a, uint8_t col_b, uint8_t row);  //clear a str from col_a to col_b in row
  void lcd_setCursor(uint8_t col, uint8_t row);  //set cursor to col and row
  void lcd_sendCommand(uint8_t command);  //send a command
  void lcd_printChar(char character);  //print a char
