@@ -12,6 +12,10 @@ Welcome to the stm32_lcd_i2c_20x5 wiki!
 
 * After i2c init in main
 
+  I2C_HandleTypeDef hi2c1;
+  uint8_t counter = 0;
+  uint8_t page = 0;
+
   lcdi2c  hi2c1; //ESSENTIAL
   //TEST LCD
   lcd_init();
